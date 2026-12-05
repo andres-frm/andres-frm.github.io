@@ -44,7 +44,9 @@ Related publications:
 
 -   Elizabeth J Howard, **Andrés F. Ramírez-Mejía**, Michael Castaño, Mary De Aquino, Henry S Pollock, Jeferson Vizentin-Bugoni, Corey E Tarwater, Dominance and food availability alter avian space use at army ant swarms, Behavioral Ecology, 2026;, arag111, https://doi.org/10.1093/beheco/arag111. **Role: coauthor, data analysis**
 
--   Jordan, Kimberley; **Ramírez-Mejía, Andrés F**.; Wilcox, Rebecca C.; Brawn, Jeffrey; Alfonso, Camilo; Tarwater, Corey. Testing the space-for-time assumption and the hygric niche hypothesis using precipitation effects on avian body condition. *Journal: Proceedings of the Royal Society B: Biological Sciences (under review)*. **Role: coauthor, data analysis**
+-   Jordan, Kimberley; **Ramírez-Mejía, Andrés F**.; Wilcox, Rebecca C.; Brawn, Jeffrey; Alfonso, Camilo; Tarwater, Corey. Testing the space-for-time assumption and the hygric niche hypothesis using precipitation effects on avian body condition. *Journal: Proceedings of the Royal Society B: Biological Sciences*. **Role: coauthor, data analysis**
+
+-   Mary De Aquino, Henry S. Pollock, J. Patrick Kelley, **Andrés F. Ramírez-Mejía**, Michael Castaño Díaz, Jeferson Vizentin-Bugoni & Corey E. Tarwater. Species’ roles, specialization, and the factors that influence roles in mixed-species animal groups. **Animal Behaviour**. **Role: review**
 :::
 
 
