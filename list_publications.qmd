@@ -61,8 +61,8 @@ arts <- tribble(~id, ~ Author, ~Year, ~Title, ~Journal, ~`Vol. ISSUE`, ~doi, ~Co
 arts$id <- nrow(arts):1
 
 # Type of question and role (same order as the rows above, following the CV)
-q_lab <- c(a = 'a · Traits & change', b = 'b · Drivers of interactions',
-           c = 'c · Interactions → processes', o = 'Other')
+q_lab <- c(a = 'a', b = 'b',
+           c = 'c', o = 'Other')
 arts$Question <- factor(unname(q_lab[c(
   'b', 'b', 'a', 'o', 'a', 'b', 'b', 'c', 'c', 'c', 'o',
   'c', 'b', 'c', 'c', 'b', 'a', 'a', 'a', 'a', 'a')]),
