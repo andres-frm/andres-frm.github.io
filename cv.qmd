@@ -1,5 +1,5 @@
 ---
-title: "CV"
+title: "CV & toolbox"
 ---
 
 ![](photos/IMG_4890.jpg){fig-align="center" width="35%"}
@@ -7,7 +7,7 @@ title: "CV"
 ### Education
 
 :::{}
-- MBA. Data Science, 2027. University of São Paulo.
+- MBA. Data Science, 2027 (ongoing). University of São Paulo.
 
 - Ph.D. Biological Sciences, 2023. National University of Tucumán, Argentina.
 
@@ -16,11 +16,62 @@ title: "CV"
 - B.Sc. Biological Sciences, 2014. University of Caldas, Colombia.
 :::
 
-### Current position
+### Positions
 
-Postdoctoral researcher with double affiliation: Department of Ecology, Zoology and Genetics, Institute of Biology, Universidade Federal de Pelotas; Department of Zoology & Physiology, University of Wyoming. *Projects*: [Army Ant Followers Project](https://www.tarwaterlab.com/copy-of-panama-plumas-project), and [Hawaii-VINE Project](https://www.tarwaterlab.com/hawaii-vine-project)
+-   **May 2024 - present.** Postdoctoral researcher with double affiliation: Department of Ecology, Zoology and Genetics, Institute of Biology, Universidade Federal de Pelotas; Department of Zoology & Physiology, University of Wyoming. *Projects*: [Army Ant Followers Project](https://www.tarwaterlab.com/copy-of-panama-plumas-project), and [Hawaii-VINE Project](https://www.tarwaterlab.com/hawaii-vine-project).
+-   **Jul. 2023 - Apr. 2024.** Postdoctoral researcher (CONICET fellowship), Institute of Regional Ecology, UNT-CONICET (Argentina). *Project*: control systems for pollination service management in blueberry crops.
 
 You can find the full version of my CV [here (english)](https://github.com/andres-frm/curriculum_vitae/blob/main/cv_eng/cv_eng.pdf), [here (spanish)](https://github.com/andres-frm/curriculum_vitae/blob/main/cvESP/cvESP.pdf), or [here (portuguese)](https://github.com/andres-frm/curriculum_vitae/blob/main/cv_portugese.pdf). You can reach me at `andresfeliper.mejia@gmail.com`.
+
+
+### Methodological toolbox
+
+| Area | What I use |
+|:-----|:-----------|
+| **Causal inference** | Pearl framework |
+| **Statistical modeling** | Frequentist and Bayesian statistics (lm, glm, glmm, hierarchical models), Gaussian process models, state-space models, time series, structural equation modeling, Bayesian networks, network analysis, simulation studies |
+| **Machine learning** | Decision trees, k-nearest neighbors, Bayesian classifiers, ensembles and random forests, SVM, clustering |
+| **Data integration** | Quantitative synthesis of datasets from multiple sources |
+| **Spatial analysis** | Google Earth Engine (basic), ArcGIS (basic), R packages `terra`, `raster` and `sf` (basic) |
+| **Programming** | R (advanced), Python (intermediate), Stan (intermediate) |
+| **Design and reproducibility** | Experimental design and data collection; Git and GitHub; RMarkdown and Quarto; open code and data (Zenodo, Dryad) |
+
+### Teaching
+
+| Year | Course | Level | Institution |
+|:-----|:-------|:------|:------------|
+| 2026 | Plant-animal ecology | Graduate | National University of Tucumán |
+| 2024 | Programming in R language | Graduate | Universidade Federal de Pelotas |
+| 2021 | Data Clinic | Graduate | National University of Tucumán |
+| 2019 | Introduction to R programming | Undergraduate | National University of Tucumán |
+
+::: {.callout-note collapse="true"}
+## Graduate courses I have taken (click to expand)
+
+| Year | Course | Institution | Hours |
+|:-----|:-------|:------------|------:|
+| 2023 | Google Earth Engine - Integral | REDES Center (CONICET), Argentina | 60 |
+| 2022 | Introduction to Bayesian statistics methods in ecology | University of Buenos Aires, Argentina | 45 |
+| 2022 | Ecosystem services: concepts, tools and perspectives | National University of Cuyo, Argentina | 45 |
+| 2022 | Data science with Python | National University of Southern Patagonia, Argentina | 40 |
+| 2021 | Models and data in ecology | National University of Comahue, Argentina | 40 |
+| 2021 | Statistical tools for addressing gender metrics | National University of Tucumán, Argentina | 40 |
+| 2020 | Ecological networks | University of São Paulo, Brazil | 60 |
+| 2019 | Pollination ecology | National University of Comahue, Argentina | 60 |
+| 2019 | 13° International Pollination Course | Federal University of Jequitinhonha Valleys, Brazil | 98 |
+| 2019 | Advanced statistical methods in ecology and evolution | University of the Republic, Uruguay | 60 |
+| 2018 | Advanced statistical models using R | National University of Córdoba, Argentina | 40 |
+:::
+
+### Fellowships and distinctions
+
+-   **2023.** Postdoctoral fellowship financed by CONICET, Argentina.
+-   **2017.** PhD fellowship financed by CONICET, Argentina.
+-   **2017.** MSc at Pontifical Javeriana University: academic merit award, *cum laude*, and honorary mention for the thesis.
+
+### Languages
+
+Spanish (native), English (advanced), Portuguese (advanced).
 
 ### Academic profiles
 
@@ -31,51 +82,18 @@ You can find the full version of my CV [here (english)](https://github.com/andre
 
 ### Outreach
 
-**2026**
+#### Press and "behind the paper"
 
-Behind the paper in *Functional Ecology*: **"Andrés F. Ramírez-Mejía | The commonness of rarity: why there are so many rare species"**
+-   **2026.** Behind the paper in *Functional Ecology*: [The commonness of rarity: why there are so many rare species](https://functionalecologists.com/2026/06/19/andres-f-ramirez-mejia-the-commonness-of-rarity-why-there-are-so-many-rare-species/).
+-   **2025.** On our *Citrus* pollination paper, in *Infobae*: [Polinizadores: el engranaje esencial detrás de los cítricos argentinos](https://www.infobae.com/revista-chacra/2025/02/22/polinizadores-el-engranaje-esencial-detras-de-los-citricos-argentinos/).
+-   **2025.** On our *Citrus* pollination paper, in *TN*: [El 60% del rendimiento de los cítricos depende de la polinización de abejas y otros insectos](https://tn.com.ar/campo/2025/02/21/el-60-del-rendimiento-de-los-citricos-depende-de-la-polinizacion-de-abejas-y-otros-insectos/).
+-   **2014.** On my undergraduate thesis, in *La Patria* (Colombia): [El trabajo de grado de un estudiante de la U. de Caldas permitió observar un puma](https://archivo.lapatria.com/manizales/el-trabajo-de-grado-de-un-estudiante-de-la-u-de-caldas-permitio-observar-un-puma-43964) and [Se observó otro puma en reserva forestal de la Chec](https://archivo.lapatria.com/manizales/se-observo-otro-puma-en-reserva-forestal-de-la-chec-88246).
 
-<https://functionalecologists.com/2026/06/19/andres-f-ramirez-mejia-the-commonness-of-rarity-why-there-are-so-many-rare-species/>
+#### Institutional notes (CONICET, in Spanish)
 
-
-**2025**
-
-Article about our last paper on *Citrus* spp. pollination: <https://www.infobae.com/revista-chacra/2025/02/22/polinizadores-el-engranaje-esencial-detras-de-los-citricos-argentinos/>
-
-News article about our last paper on *Citrus* spp. pollination:
-<https://tn.com.ar/campo/2025/02/21/el-60-del-rendimiento-de-los-citricos-depende-de-la-polinizacion-de-abejas-y-otros-insectos/>
-
-**2024**
-
-Something about pollination of *Citrus* spp. crops in Argentina:
-<https://noasur.conicet.gov.ar/las-abejas-y-su-arte-de-polinizar-para-el-crecimiento-de-la-produccion-nacional-de-citricos/>
-
-Something about blueberry pollination:
-<https://ier.conicet.gov.ar/maximizando-la-produccion-de-arandanos-umbrales-optimos-de-polinizacion/>
-
-
-**2023**
-
-Something about blueberry pollination:
-<https://ier.conicet.gov.ar/arandanos-polinizacion-y-produccion-en-sudamerica/>
-
-Something about blueberry pollination:
-<https://ier.conicet.gov.ar/el-paso-a-paso-del-servicio-de-polinizacion-en-cultivos-de-arandano-patrones-y-mecanismos/>
-
-Something about blueberry pollination: <https://ier.conicet.gov.ar/arandanormlb1/>
-
-
-**2022**
-
-Something about our international collaboration in the [SURPASS](https://bee-surpass.org) project:
-<https://ier.conicet.gov.ar/salvaguardar-los-polinizadores-y-los-servicios-de-polinizacion/>
-
-
-**2014**
-
-These are a couple of news articles about my undergraduate thesis:
-
--   <https://archivo.lapatria.com/manizales/se-observo-otro-puma-en-reserva-forestal-de-la-chec-88246>
-
--   <https://archivo.lapatria.com/manizales/el-trabajo-de-grado-de-un-estudiante-de-la-u-de-caldas-permitio-observar-un-puma-43964>
-
+-   **2024.** [Las abejas y su arte de polinizar para el crecimiento de la producción nacional de cítricos](https://noasur.conicet.gov.ar/las-abejas-y-su-arte-de-polinizar-para-el-crecimiento-de-la-produccion-nacional-de-citricos/)
+-   **2024.** [Maximizando la producción de arándanos: umbrales óptimos de polinización](https://ier.conicet.gov.ar/maximizando-la-produccion-de-arandanos-umbrales-optimos-de-polinizacion/)
+-   **2023.** [Arándanos: polinización y producción en Sudamérica](https://ier.conicet.gov.ar/arandanos-polinizacion-y-produccion-en-sudamerica/)
+-   **2023.** [El paso a paso del servicio de polinización en cultivos de arándano: patrones y mecanismos](https://ier.conicet.gov.ar/el-paso-a-paso-del-servicio-de-polinizacion-en-cultivos-de-arandano-patrones-y-mecanismos/)
+-   **2023.** [Blueberry pollination note (IER-CONICET)](https://ier.conicet.gov.ar/arandanormlb1/) *(placeholder title: replace with the real headline)*
+-   **2022.** On our international collaboration in the [SURPASS](https://bee-surpass.org) project: [Salvaguardar los polinizadores y los servicios de polinización](https://ier.conicet.gov.ar/salvaguardar-los-polinizadores-y-los-servicios-de-polinizacion/)

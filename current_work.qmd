@@ -1,10 +1,68 @@
 ---
-title: "Projects"
+title: "Research lines"
 ---
 
-# Current projects
+I split my works into three questions (the same ones tagged in the [publications table](list_publications.qmd)), and each project below fits in one of them. Basic and applied ecology are mixed on purpose.
 
-### Mechanisms explaining temporal dynamics of seed dispersal networks in island ecosystems (2025-current)
+# (a) Traits and responses to environmental change
+
+*Who copes with change, and what do their traits say about it?*
+
+### Functional response of bats to urbanization
+
+<span class="badge text-bg-secondary">Past</span> <span class="badge text-bg-light border">Master's, 2015-2017</span>
+
+**In plain words:** *[PLACEHOLDER: one informal line. What is the question, and why should anyone care?]*
+
+This project took place in the main urban-rural gradient of the Orinoquia ecoregion in Colombia, and I studied how phyllostomid bats respond functionally to landscape transformation across spatial scales. *[PLACEHOLDER: the original page cut this description mid-sentence ("We aimed to evaluate: (i) how the urbanization..."). Finish the list of aims here.]*
+
+Master's thesis: *Seed dispersion and functional diversity of phyllostomid bats in an anthropogenic landscape: a multi-scale approach*, under the supervision of Dr. [Francisco Sánchez](https://scholar.google.com/citations?user=6MC0Yx8AAAAJ&hl=en) and Dr. [J. Nicolás Urbina-Cardona](https://scholar.google.com/citations?user=uMBjaFgAAAAJ&hl=en).
+
+Related publications:
+
+::: {.border}
+
+-   **Ramírez-Mejía A F**, Sánchez F, Urbina-Cardona N, & Ladino N. **(2026)**. Functional divergence drives the prevalence of low-abundance species in bat assemblages. *Functional Ecology*, 40(6): 1587-1602. <https://doi.org/10.1111/1365-2435.70333>. **Role: first author**
+
+-   **Ramírez-Mejía A F**, Urbina-Cardona N, & Sánchez F. **(2022)**. The interplay of spatial scale and landscape transformation moderates the abundance and intraspecific variation in the ecomorphological traits of a phyllostomid bat. *Journal of Tropical Ecology*, 38(1): 31-38. <https://doi.org/10.1017/S026646742100047X>. **Role: first author**
+
+-   **Ramírez-Mejía A F**, Urbina-Cardona N, & Sánchez F. **(2020)**. Functional diversity of phyllostomid bats in an urban-rural landscape: a scale-dependent analysis. *Biotropica*, 52(6): 1168-1182. <https://doi.org/10.1111/btp.12816>. **Role: first author**
+:::
+
+\
+
+### Diversity and activity patterns of birds and terrestrial mammals
+
+<span class="badge text-bg-secondary">Past</span> <span class="badge text-bg-light border">Undergraduate, 2008-2014</span>
+
+**In plain words:** *[PLACEHOLDER: one informal line. What is the question, and why should anyone care?]*
+
+During my undergraduate thesis I studied the effect of *Eucalyptus grandis* reforestation on the abundance and activity patterns of mammals and birds in the central Andes of Colombia. This was my very beginning in science: learning how to ask questions, design field experiments, collect and analyze data, interpret results, and write and publish papers. I conducted the project under the supervision of Dr. [Francisco Sánchez](https://scholar.google.com/citations?user=6MC0Yx8AAAAJ&hl=es).
+
+This work resulted in the following publications:
+
+::: {.border}
+
+-   **Ramírez-Mejía A F**, Echeverry-Galvis M A, & Sánchez F. **(2021)**. [*Activity and habitat use by understory birds in a native Andean forest and a eucalypt plantation*](https://doi.org/10.1676/19-54). *Wilson Journal of Ornithology*. 132(3): 721-729.
+
+-   **Ramírez-Mejía A F**, & Sánchez F. **(2016)**. [*Activity patterns and habitat use of mammals in an Andean forest and a Eucalyptus reforestation in Colombia*](http://doi.org/10.4404/hystrix-27.2-11319). *Hystrix, the Italian Journal of Mammalogy*, 27(2): 104-110.
+
+-   **Ramírez-Mejía A F**, & Sánchez F. **(2015)**. [*Non-volant mammals in a protected area on the Central Andes of Colombia: new records for the Caldas department and the Chinchiná River basin*](http://dx.doi.org/10.15560/11.2.1582). *Check List*, 11(2):1-6, Article 1582.
+:::
+
+Related notes in local newspapers (Spanish): [El trabajo de grado de un estudiante de la U. de Caldas permitió observar un puma](https://archivo.lapatria.com/manizales/el-trabajo-de-grado-de-un-estudiante-de-la-u-de-caldas-permitio-observar-un-puma-43964) and [Se observó otro puma en reserva forestal de la Chec](https://archivo.lapatria.com/manizales/se-observo-otro-puma-en-reserva-forestal-de-la-chec-88246).
+
+\
+
+# (b) What drives species interactions
+
+*Who interacts with whom, when, and why?*
+
+### Mechanisms explaining temporal dynamics of seed dispersal networks in island ecosystems
+
+<span class="badge text-bg-success">Current</span> <span class="badge text-bg-light border">2025-now</span>
+
+**In plain words:** *[PLACEHOLDER: one informal line. What is the question, and why should anyone care?]*
 
 ![](photos/time_series.jpg){fig-align="center" width="600" group="my-gallery"}
 
@@ -22,7 +80,11 @@ Related publications:
 
 \
 
-### Biotic and abiotic drivers of the structure of non-trophic interaction networks in tropical forests (2024-current)
+### Biotic and abiotic drivers of the structure of non-trophic interaction networks in tropical forests
+
+<span class="badge text-bg-success">Current</span> <span class="badge text-bg-light border">2024-now</span>
+
+**In plain words:** *[PLACEHOLDER: one informal line. What is the question, and why should anyone care?]*
 
 ![Causal model explaining network structure of ant-followers interaction networks in tropical forest.](photos/figure1.jpg){fig-align="center" width="550"}
 
@@ -44,13 +106,20 @@ Related publications:
 
 -   Elizabeth J Howard, **Andrés F. Ramírez-Mejía**, Michael Castaño, Mary De Aquino, Henry S Pollock, Jeferson Vizentin-Bugoni, Corey E Tarwater, Dominance and food availability alter avian space use at army ant swarms, Behavioral Ecology, 2026;, arag111, https://doi.org/10.1093/beheco/arag111. **Role: coauthor, data analysis**
 
--   Jordan, Kimberley; **Ramírez-Mejía, Andrés F**.; Wilcox, Rebecca C.; Brawn, Jeffrey; Alfonso, Camilo; Tarwater, Corey. Testing the space-for-time assumption and the hygric niche hypothesis using precipitation effects on avian body condition. *Journal: Proceedings of the Royal Society B: Biological Sciences*. **Role: coauthor, data analysis**
+-   Jordan, K. C., **Ramírez-Mejía, A. F.**, Wilcox, R. C., Brawn, J. D., Alfonso, C., & Tarwater, C. E. 2026. Testing the space-for-time assumption and the hygric niche hypothesis using precipitation effects on avian body condition. *Proceedings of the Royal Society B: Biological Sciences*, 293(2084). https://doi.org/10.1098/rspb.2026.1508. **Role: coauthor, data analysis**
 
--   Mary De Aquino, Henry S. Pollock, J. Patrick Kelley, **Andrés F. Ramírez-Mejía**, Michael Castaño Díaz, Jeferson Vizentin-Bugoni & Corey E. Tarwater. Species’ roles, specialization, and the factors that influence roles in mixed-species animal groups. **Animal Behaviour**. **Role: review**
+-   Mary De Aquino, Henry S. Pollock, J. Patrick Kelley, **Andrés F. Ramírez-Mejía**, Michael Castaño Díaz, Jeferson Vizentin-Bugoni & Corey E. Tarwater. Species’ roles, specialization, and the factors that influence roles in mixed-species animal groups. *Proceedings of the Royal Society B: Biological Sciences (under review)*. **Role: coauthor**
 :::
 
+# (c) From interactions to ecological processes
 
-### Low opportunity cost areas in large-scale monoculture for pollinator conservation (2023-current)
+*What do those interactions do: pollination, seed dispersal, crop production?*
+
+### Low opportunity cost areas in large-scale monoculture for pollinator conservation
+
+<span class="badge text-bg-success">Current</span> <span class="badge text-bg-light border">2023-now</span>
+
+**In plain words:** *[PLACEHOLDER: one informal line. What is the question, and why should anyone care?]*
 
 \
 
@@ -66,9 +135,11 @@ This project is conducted in partnership with the NGO [Proyungas](https://proyun
 -   Monasterologo, M, **Ramírez-Mejía A. F.**, et al. **(2024)**. Animal pollination contributes to more than half of Citrus spp. production despite the species and cultivar. *Scientific reports*, vol 14, Article number: 22309.  <https://www.nature.com/articles/s41598-024-73591-6>.
 :::
 
-# Past projects
+### A control system for managing pollination service in blueberries
 
-### A control system for managing pollination service in blueberries (2023-2024)
+<span class="badge text-bg-secondary">Past</span> <span class="badge text-bg-light border">2023-2024</span>
+
+**In plain words:** *[PLACEHOLDER: one informal line. What is the question, and why should anyone care?]*
 
 \
 
@@ -84,9 +155,11 @@ This project was part of past postdoctoral work under the supervision of [Dr. Pe
 -   **Ramírez-Mejía A. F.**, Chacoff N., Cavigliasso P., Blendinger P. **(2024)**. How much is enough? Optimizing beehive stocking densities to maximize the production of a pollinator-dependent crop. *Ecological modelling*, vol 498: <https://doi.org/10.1016/j.ecolmodel.2024.110891>.
 :::
 
+### Pollination service and blueberry production in Argentina
 
+<span class="badge text-bg-secondary">Past</span> <span class="badge text-bg-light border">2018-2023 (PhD)</span>
 
-### Pollination service and blueberry production in Argentina (2018-2023)
+**In plain words:** *[PLACEHOLDER: one informal line. What is the question, and why should anyone care?]*
 
 \
 
@@ -118,3 +191,13 @@ This work was part of [SURPASS2](https://bee-surpass.org), an international coll
 
 -   **Ramírez-Mejía A F**, Lomáscolo S & Blendinger P. **(2023)** *Hummingbirds, honeybees, and wild insect pollinators affect yield and berry quality of blueberries depending on cultivar and farm's spatial context*. *Agriculture Ecosystems and Environment*. DOI: <https://doi.org/10.1016/j.agee.2022.108229>
 :::
+
+# Beyond ecology: a data-science side quest
+
+### Seasonal dengue risk in the Brazilian Northeast
+
+<span class="badge text-bg-info">Side quest</span> <span class="badge text-bg-light border">MBA, Data Science (USP), 2026-2027</span>
+
+**In plain words:** *[PLACEHOLDER: one informal line. What is the question, and why should anyone care?]*
+
+I used public data from Brazilian health organizations (DataSUS) to estimate the periods of the year with the highest probability of dengue infection in the Brazilian Northeast, using Bayesian state-space models. The goal is to generate information that helps governmental organizations prepare the health system for those periods. It is a side project of my MBA, but it runs on the same toolbox I use for ecological time series.

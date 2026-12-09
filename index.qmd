@@ -1,5 +1,5 @@
 ---
-title: "About me"
+title: "About"
 resources:
   - photos/frugivory_banner.jpg
 ---
@@ -17,25 +17,32 @@ I'm a postdoctoral researcher at the [Ecological Interactions Lab](https://sites
 
 I created this website to share my work and my general interests outside academic formality.
 
-### Research topic
+### What I work on
 
-I’m an ecologist with a deep curiosity for understanding how species interactions and functional diversity drive ecological processes. In my research, I have used model systems like mammals, birds, and pollinators, combining quantitative methods and field experiments to address my questions. During my PhD, I studied the mechanisms regulating pollinator contributions to the production of pollination-dependent crops in Argentina (South America). This research focused on developing management strategies to enhance pollination service and crop productivity. Currently, I’m investigating mechanisms underlying non-trophic interactions of tropical birds in Panama ([Army Ant Followers Project](https://www.tarwaterlab.com/copy-of-panama-plumas-project)), and temporal dynamics of seed dispersal networks in Hawaii ([Hawaii-VINE Project](https://www.tarwaterlab.com/hawaii-vine-project)). I also collaborate on projects focused on pollinator conservation in large-scale citrus crops. Thus, my work consistently bridges basic and applied ecology to understand the consequences of species interactions for both natural and human-dominated ecosystems. You can find more  details [here](https://andres-frm.github.io/current_work.html).
+I'm an ecologist trying to understand how traits and interactions make ecosystems work. I usually move among three questions:
 
+-   **(a) Traits and species response:** how do functional traits explain the response of species to environmental change?
+-   **(b) Drivers of interactions:** which biotic and abiotic factors affect who interacts with whom (and when)?
+-   **(c) Interactions → processes:** what do those interactions do for ecological processes?
 
+I work with mammals (mostly bats), birds and pollinators, and I use causal inference and Bayesian modeling to go from patterns to mechanisms and, when relevant, to management recommendations. That is, work with different model systems to navigate between basic and applied ecology. I emphasize open and reproducible science, so code and data from my studies are publicly available (see [Papers, data & code](list_publications.qmd)).
 
+**Right now** I'm studying the mechanisms behind non-trophic interactions of tropical birds in Panama ([Army Ant Followers Project](https://www.tarwaterlab.com/copy-of-panama-plumas-project)) and mechanisms explaining  seed dispersal intereactions in Hawaii ([Hawaii-VINE Project](https://www.tarwaterlab.com/hawaii-vine-project)). I also collaborate on pollinator research in large-scale crops. Before that, my PhD in Argentina looked at the mechanisms behind pollinators' contribution to pollination-dependent crops, with the goal of developing management strategies to enhance pollination service and crop productivity. You can find the details in [Research lines](current_work.qmd).
 
-### Interests
+----------------
+**Beyond ecology** -- My interest in applied ecology and in using data to make a difference in how we live has taken me to other fields. As a side project, I'm using data from Brazilian health organizations to estimate when in the year dengue infection is most likely in the states of the Brazilian Northeast. The goal is to generate information that helps governmental organizations prepare the health system for those periods. This project is part of an ongoing MBA in Data Science at the University of São Paulo (2026-2027)
+----------------
 
--   Ecological interactions
--   Pollination and frugivory
--   Ecosystem services
--   Community ecology
--   Functional diversity
+### Interests at a glance
+
+-   **Systems:** bats, birds, pollinators (and the plants they interact with)
+-   **Questions:** traits and environmental change · drivers of interactions · interactions and ecological processes
+-   **Tools:** causal inference, Bayesian modeling, ecological networks, R / Stan / Python
 
 ### What I like/love
 
 -   Biking.
--   Literature (Dostoyevski, García Márquez, Sábato, and Vasili Grossman are personal friends).
+-   Literature (Dostoevsky, García Márquez, Sábato, and Vasili Grossman are personal friends).
 -   Dark beer.
 -   Muay Thai.
 -   Animals in general, but particularly pollinators, bats, cats and dogs.
@@ -60,9 +67,6 @@ I’m an ecologist with a deep curiosity for understanding how species interacti
 ![*Phyllostomus elongatus* with a hefty load (Colombian Orinoquia, 2016)](photos/Phyllostomus_elongatus.jpg){group="my-gallery"}
 
 ![Pollination experiments in blueberry field (Argentina, 2019)](photos/IMG_20190523_151734.jpg){group="my-gallery"}
-
-
-
 
 :::
 

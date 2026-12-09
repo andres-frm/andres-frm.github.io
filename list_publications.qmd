@@ -1,17 +1,26 @@
 ---
-title: "Publications"
+title: "Papers, data & code"
 resources:
   - photos/pollination_banner.jpg
 ---
 
 ::: {.page-banner style="background-image: linear-gradient(to bottom, rgba(30,32,15,0) 45%, rgba(30,32,15,0.7) 100%), url('photos/pollination_banner.jpg'); background-position: center 68%;"}
 <div class="page-banner-text">
-<h1>Publications</h1>
+<h1>Papers, data &amp; code</h1>
 <p>Peer-reviewed articles, book chapters &amp; datasets</p>
 </div>
 :::
 
 Feel free to contact me if you request a copy or have comments to any work.
+
+**20 peer-reviewed articles (19 published, 1 in press), 11 of them as first author**, plus book chapters, datasets and code. Everything is tagged with the type of question it addresses, so you can filter the table below:
+
+-   **a · Traits & change:** traits and species' responses to the environment
+-   **b · Drivers of interactions:** what explains who interacts with whom
+-   **c · Interactions → processes:** how interactions affect ecological processes (pollination, crop production…)
+-   **Other:** collaborations outside these lines
+
+Open science is part of my interests, code and data sets are also available.
 
 ```{r, echo=FALSE, warning=FALSE, message=FALSE, results='hide'}
 
@@ -21,11 +30,12 @@ sapply(c('tibble', 'DT', 'ggplot2'),
 arts <- tribble(~id, ~ Author, ~Year, ~Title, ~Journal, ~`Vol. ISSUE`, ~doi, ~Coauthor,
                 1, 'Ramírez-Mejía A. F. et al.', 2026, "Biotic and abiotic factors directly and indirectly shape mixed-species group structure across a rainfall gradient", 'Ecology', '107(10): e70578', '10.1002/ecy.70578', F,
                 1, 'Howard, E.J., Ramírez-Mejía A. F., ... Tarwater, C. E.', 2026, "Dominance and food availability alter avian space use at army ant swarms", 'Behavioral Ecology', 'arag111', '10.1093/beheco/arag111', T,
+                1, 'Jordan, K. C., Ramírez-Mejía A. F., Wilcox, R. C., Brawn, J. D., Alfonso, C., Tarwater, C. E.', 2026, "Testing the space-for-time assumption and the hygric niche hypothesis using precipitation effects on avian body condition", 'Proceedings of the Royal Society B', '293(2084)', '10.1098/rspb.2026.1508', T,
                 1, 'Pulido-Guarín, H., ... Ramírez-Mejía A. F., Galindo-Cardona, A.', 2026, "Three methods for measuring the Earth's magnetic field intensity in Apis mellifera drone congregation areas.", 'Environmental Entomology', '(55)3', '10.1093/ee/nvag056', T,
                 1, 'Ramírez-Mejía A. F. et al.', 2026, "Functional divergence drives the prevalence of low-abundance species in bat assemblages", 'Functional ecology', '40(6)', '10.1111/1365-2435.70333', F,
-        1, 'Juliana Wolter ... Ramírez-Mejía A. F. ..., Rafael Dias.', 2026, 'Intrinsic and extrinsic drivers shape frugivore functional diversity within a tree population', 'Ecosphere', '(17)24', '10.1002/ecs2.70453', T, 
+        1, 'Juliana Wolter ... Ramírez-Mejía A. F. ..., Rafael Dias.', 2026, 'Intrinsic and extrinsic drivers shape frugivore functional diversity within a tree population', 'Ecosphere', '17(2)', '10.1002/ecs2.70453', T, 
         1, 'Laura Gómez-Murillo, ..., Ramírez-Mejía A. F., Corey E. Tarwater.', 2026, 'Rainfall alters network structure while fragmentation results in the breakdown of a mixed-species group of birds', 'Oecologia', '208:34', '10.1007/s00442-026-05869-7', T,
-        1, 'Chacoff, N., ..., Ramírez-Mejía, A. F., et al.', 2023, 'Book - Hacia una agricultura sustentable: ¿Por qué nos importa la biodiversidad? In: Brown, A., & Sánchez, E. Argentina Sustentable: El Norte Grande. 1. ed.', 'ISBN 978-631-90041-4-4', NA, 'https://heyzine.com/flip-book/8ee211f45a.html#page/1', T, 
+        1, 'Chacoff, N., Monmany-Garzia, A. C., Ramírez-Mejía, A. F., Castillo, S., Aragón, R.', 2025, 'Book - Hacia una agricultura sustentable: ¿Por qué nos importa la biodiversidad? In: Brown, A., & Sánchez, E. Argentina Sustentable: El Norte Grande. 1. ed.', 'ISBN 978-631-90041-4-4', NA, 'https://heyzine.com/flip-book/8ee211f45a.html#page/1', T, 
         1, 'Ramírez-Mejía, A. F. et al.', 2024, 'How much is enough? Optimizing beehive stocking densities to maximize the production of a pollinator-dependent crop', 'Ecological Modelling', '498', '10.1016/j.ecolmodel.2024.110891', F, 
         1, 'Monasterologo, M, Ramírez-Mejía, A. F., et al.', 2024, 
         'Animal pollination contributes to more than half of Citrus spp. production despite the species and cultivar', 'Scientific reports', 
@@ -50,6 +60,21 @@ arts <- tribble(~id, ~ Author, ~Year, ~Title, ~Journal, ~`Vol. ISSUE`, ~doi, ~Co
 
 arts$id <- nrow(arts):1
 
+# Type of question and role (same order as the rows above, following the CV)
+q_lab <- c(a = 'a · Traits & change', b = 'b · Drivers of interactions',
+           c = 'c · Interactions → processes', o = 'Other')
+arts$Question <- factor(unname(q_lab[c(
+  'b', 'b', 'a', 'o', 'a', 'b', 'b', 'c', 'c', 'c', 'o',
+  'c', 'b', 'c', 'c', 'b', 'a', 'a', 'a', 'a', 'a')]),
+  levels = unname(q_lab))
+arts$Role <- factor(c(
+  'First author', 'Coauthor, data analysis', 'Coauthor, data analysis', 'Coauthor',
+  'First author', 'Coauthor, data analysis', 'Coauthor, data analysis', 'Coauthor',
+  'First author', 'Coauthor, data analysis', 'Coauthor', 'First author',
+  'First author', 'Coauthor', 'First author', 'Coauthor, data analysis',
+  'First author', 'First author', 'First author', 'First author', 'First author'))
+stopifnot(nrow(arts) == 21, identical(arts$Role == 'First author', !arts$Coauthor))
+
 
 ```
 
@@ -64,18 +89,18 @@ arts_dt$DOI <- ifelse(
 names(arts_dt)[names(arts_dt) == 'id'] <- '#'
 
 DT::datatable(
-  arts_dt[, c('#', 'Author', 'Year', 'Title', 'Journal', 'DOI')],
+  arts_dt[, c('#', 'Author', 'Year', 'Title', 'Journal', 'Question', 'Role', 'DOI')],
   rownames = FALSE,
   filter = 'top',
   class = 'hover row-border stripe',
   style = 'bootstrap5',
-  caption = 'List of published articles — click a column header to sort, or use the boxes below the headers to filter.',
+  caption = 'Articles and book chapters. Click a column header to sort, or use the boxes below the headers to filter (try the Question column).',
   options = list(
     pageLength = 10,
     order = list(list(0, 'desc')),
     columnDefs = list(
-      list(className = 'dt-center', targets = c(0, 2, 5)),
-      list(width = '35%', targets = 3)
+      list(className = 'dt-center', targets = c(0, 2, 7)),
+      list(width = '30%', targets = 3)
     )
   ),
   escape = FALSE
@@ -98,9 +123,7 @@ tibble(y = c('First author', 'Coauthorships'),
 
 ```
 
-### Accepted
-
--  Jordan, Kimberley; **Ramírez-Mejía, Andrés F**.; Wilcox, Rebecca C.; Brawn, Jeffrey ; Alfonso, Camilo; Tarwater, Corey. Testing the space-for-time assumption and the hygric niche hypothesis using precipitation effects on avian body condition. *Journal: Proceedings of the Royal Society B: Biological Sciences*. **Role: coauthor, data analysis**
+### In press
 
 -   Mauro Galetti, **Ramírez-Mejía A. F.**, et al. Biogeographic constraints structure ecological interaction outcomes across island ecosystems. **Science Advances**. **Role: coauthor, data analysis**
 
@@ -110,7 +133,7 @@ tibble(y = c('First author', 'Coauthorships'),
 
 -   **Andrés F. Ramírez-Mejía**, Corey E. Tarwater, J. Patrick Kelley, Jinelle H. Sperry, Jeffrey T. Foster, Donald R. Drake, and Jeferson Vizentin-Bugoni. Temporal dynamics of seed-dispersal networks: Disentangling the role of direct biotic and abiotic factors and bottom-up processes. *Journal: Ecology*. **Role: first author**
 
--   Mary De Aquino, Henry S. Pollock, J. Patrick Kelley, **Andrés F. Ramírez-Mejía**, Michael Castaño Díaz, Jeferson Vizentin-Bugoni & Corey E. Tarwater. Species’ roles, specialization, and the factors that influence roles in mixed-species animal groups. **Animal Behaviour**. **Role: review**
+-   Mary De Aquino, Henry S. Pollock, J. Patrick Kelley, **Andrés F. Ramírez-Mejía**, Michael Castaño Díaz, Jeferson Vizentin-Bugoni & Corey E. Tarwater. Species’ roles, specialization, and the factors that influence roles in mixed-species animal groups. **Proceedings of the Royal Society B: Biological Sciences**. **Role: coauthor**
 
 
 :::
@@ -206,6 +229,8 @@ DT::datatable(
 ### Theses
 
 :::{}
+-   **MBA, Data Science** --- (2026-2027, ongoing). Dengue no Nordeste brasileiro: caracterização e estimação do risco sazonal (*Dengue in northeastern Brazil: characterization and estimation of seasonal risk*). University of São Paulo.
+
 -   **PhD degree** --- (2018 - 2023). The step-by-step of pollination service in blueberry crops: patterns and mechanisms. Thesis advisors: [Dr Pedro G. Blendinger](https://scholar.google.com/citations?user=9oyNtX0AAAAJ&hl=en&oi=ao); independent research CONICET, assistant professor UNT. [Dr Silvia Lomáscolo](https://scholar.google.com/citations?hl=en&user=r9PAo-QAAAAJ); assistant researcher CONICET.
 
 -   **Master's degree** --- (2015 - 2017) Seed dispersion and functional diversity of phyllostomid bats in an anthropogenic landscape: a multi-scale approach. Thesis advisors: [Dr Francisco Sánchez](https://scholar.google.com/citations?user=6MC0Yx8AAAAJ&hl=en); Universidad de los Llanos, Colombia. [Dr J. Nicolás Urbina-Cardona](https://scholar.google.com/citations?user=uMBjaFgAAAAJ&hl=en); Pontificia Universidad Javeriana, Colombia.
