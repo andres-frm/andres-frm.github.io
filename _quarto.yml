@@ -27,7 +27,7 @@ website:
         text: "CV & toolbox"
       - href: list_publications.qmd
         text: "Papers, data & code"
-      #- href: current_work.qmd
+      # - href: current_work.qmd
       #  text: "Research lines"
       #- blog_stats.qmd
 
