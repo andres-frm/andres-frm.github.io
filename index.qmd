@@ -30,7 +30,8 @@ I work with mammals (mostly bats), birds and pollinators, and I use causal infer
 **Right now** I'm studying the mechanisms behind non-trophic interactions of tropical birds in Panama ([Army Ant Followers Project](https://www.tarwaterlab.com/copy-of-panama-plumas-project)) and mechanisms explaining  seed dispersal intereactions in Hawaii ([Hawaii-VINE Project](https://www.tarwaterlab.com/hawaii-vine-project)). I also collaborate on pollinator research in large-scale crops. Before that, my PhD in Argentina looked at the mechanisms behind pollinators' contribution to pollination-dependent crops, with the goal of developing management strategies to enhance pollination service and crop productivity. You can find the details in [Research lines](current_work.qmd).
 
 ----------------
-**Beyond ecology** -- My interest in applied ecology and in using data to make a difference in how we live has taken me to other fields. As a side project, I'm using data from Brazilian health organizations to estimate when in the year dengue infection is most likely in the states of the Brazilian Northeast. The goal is to generate information that helps governmental organizations prepare the health system for those periods. This project is part of an ongoing MBA in Data Science at the University of São Paulo (2026-2027)
+**Beyond ecology** -- My interest in applied ecology and in using data to make a difference in how we live has taken me to other fields. As a side project, I’m using Brazilian health data to estimate when dengue is most likely to peak during the year in the Northeast states. The goal is to generate information that helps governmental organizations prepare the health system for those periods. This project is part of an ongoing MBA in Data Science at the University of São Paulo (2026–2027).
+
 ----------------
 
 ### Interests at a glance
