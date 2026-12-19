@@ -28,6 +28,7 @@ sapply(c('tibble', 'DT', 'ggplot2'),
        function(x) library(x, character.only = T))
 
 arts <- tribble(~id, ~ Author, ~Year, ~Title, ~Journal, ~`Vol. ISSUE`, ~doi, ~Coauthor,
+                1, 'Galetti M., Ramírez-Mejía A. F., ... Traveset A.', 2026, "Biogeographic constraints structure ecological interaction outcomes across island ecosystems", 'Science Advances', "12(eaej1957)", "10.1126/sciadv.aej1957", T,
                 1, 'Ramírez-Mejía A. F. et al.', 2026, "Biotic and abiotic factors directly and indirectly shape mixed-species group structure across a rainfall gradient", 'Ecology', '107(10): e70578', '10.1002/ecy.70578', F,
                 1, 'Howard, E.J., Ramírez-Mejía A. F., ... Tarwater, C. E.', 2026, "Dominance and food availability alter avian space use at army ant swarms", 'Behavioral Ecology', 'arag111', '10.1093/beheco/arag111', T,
                 1, 'Jordan, K. C., Ramírez-Mejía A. F., Wilcox, R. C., Brawn, J. D., Alfonso, C., Tarwater, C. E.', 2026, "Testing the space-for-time assumption and the hygric niche hypothesis using precipitation effects on avian body condition", 'Proceedings of the Royal Society B', '293(2084)', '10.1098/rspb.2026.1508', T,
@@ -64,16 +65,17 @@ arts$id <- nrow(arts):1
 q_lab <- c(a = 'a', b = 'b',
            c = 'c', o = 'Other')
 arts$Question <- factor(unname(q_lab[c(
-  'b', 'b', 'a', 'o', 'a', 'b', 'b', 'c', 'c', 'c', 'o',
+  'b', 'b', 'b', 'a', 'o', 'a', 'b', 'b', 'c', 'c', 'c', 'o',
   'c', 'b', 'c', 'c', 'b', 'a', 'a', 'a', 'a', 'a')]),
   levels = unname(q_lab))
 arts$Role <- factor(c(
+  'Coauthor, data analysis',
   'First author', 'Coauthor, data analysis', 'Coauthor, data analysis', 'Coauthor',
   'First author', 'Coauthor, data analysis', 'Coauthor, data analysis', 'Coauthor',
   'First author', 'Coauthor, data analysis', 'Coauthor', 'First author',
   'First author', 'Coauthor', 'First author', 'Coauthor, data analysis',
   'First author', 'First author', 'First author', 'First author', 'First author'))
-stopifnot(nrow(arts) == 21, identical(arts$Role == 'First author', !arts$Coauthor))
+stopifnot(nrow(arts) == 22, identical(arts$Role == 'First author', !arts$Coauthor))
 
 
 ```
@@ -125,7 +127,6 @@ tibble(y = c('First author', 'Coauthorships'),
 
 ### In press
 
--   Mauro Galetti, **Ramírez-Mejía A. F.**, et al. Biogeographic constraints structure ecological interaction outcomes across island ecosystems. **Science Advances**. **Role: coauthor, data analysis**
 
 ### Articles under review
 
