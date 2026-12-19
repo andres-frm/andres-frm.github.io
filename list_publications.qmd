@@ -28,7 +28,7 @@ sapply(c('tibble', 'DT', 'ggplot2'),
        function(x) library(x, character.only = T))
 
 arts <- tribble(~id, ~ Author, ~Year, ~Title, ~Journal, ~`Vol. ISSUE`, ~doi, ~Coauthor,
-                1, 'Galetti M., Ramírez-Mejía A. F., ... Traveset A.', 2026, "Biogeographic constraints structure ecological interaction outcomes across island ecosystems", 'Science Advances', "12(eaej1957)", "10.1126/sciadv.aej1957", T,
+                1, 'Galetti M., Ramírez-Mejía A. F., ... Traveset A.', 2026, "Biogeographic constraints structure ecological interaction outcomes across island ecosystems", 'Science Advances', "12(51)", "10.1126/sciadv.aej1957", T,
                 1, 'Ramírez-Mejía A. F. et al.', 2026, "Biotic and abiotic factors directly and indirectly shape mixed-species group structure across a rainfall gradient", 'Ecology', '107(10): e70578', '10.1002/ecy.70578', F,
                 1, 'Howard, E.J., Ramírez-Mejía A. F., ... Tarwater, C. E.', 2026, "Dominance and food availability alter avian space use at army ant swarms", 'Behavioral Ecology', 'arag111', '10.1093/beheco/arag111', T,
                 1, 'Jordan, K. C., Ramírez-Mejía A. F., Wilcox, R. C., Brawn, J. D., Alfonso, C., Tarwater, C. E.', 2026, "Testing the space-for-time assumption and the hygric niche hypothesis using precipitation effects on avian body condition", 'Proceedings of the Royal Society B', '293(2084)', '10.1098/rspb.2026.1508', T,
